@@ -110,7 +110,7 @@ export default function LandingPage() {
           title: "Logística Empresarial",          description: "Parceria estratégica para empresas que demandam agilidade na distribuição logística.",          icon: Building,
           mediaItems: [
             { imageSrc: "http://img.b2bpic.net/free-photo/call-center-agent-talking-headset-mic-typing-keyboard_482257-125066.jpg", imageAlt: "Logística" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg", imageAlt: "Logística" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg?_wi=1", imageAlt: "Logística" },
           ]
         },
       ]}
@@ -141,7 +141,7 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       testimonials={[
-        { id: "1", name: "Sarah Johnson", handle: "CEO", testimonial: "Empresa super rápida e atendimento nota 1.000.", imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg" },
+        { id: "1", name: "Sarah Johnson", handle: "CEO", testimonial: "Empresa super rápida e atendimento nota 1.000.", imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg?_wi=2" },
         { id: "2", name: "Michael Chen", handle: "CTO", testimonial: "Transporte impecável, nunca perdemos um prazo.", imageSrc: "http://img.b2bpic.net/free-photo/asian-depot-worker-scanning-barcodes-packages-warehouse-reviewing-shipping-labels_482257-136342.jpg" },
         { id: "3", name: "Emily Rodriguez", handle: "Marketing", testimonial: "Agilidade e comunicação excelente.", imageSrc: "http://img.b2bpic.net/free-photo/call-center-onboarding-specialist-training-intern-how-use-computer-software_482257-117866.jpg" },
         { id: "4", name: "David Kim", handle: "Product Manager", testimonial: "Muito profissionais, recomendo a todos.", imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468839.jpg" },
