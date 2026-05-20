@@ -88,7 +88,7 @@ export default function LandingPage() {
           href: "https://wa.me/5511000000000",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/truck-speeding-through-urban-highway-supplychain-delivery_169016-71317.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/truck-speeding-through-urban-highway-supplychain-delivery_169016-71317.jpg?_wi=1"
       imageAlt="Transporte rodoviário em SP"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -168,7 +168,7 @@ export default function LandingPage() {
               imageAlt: "Rodoviário",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/truck-speeding-through-urban-highway-supplychain-delivery_169016-71317.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/truck-speeding-through-urban-highway-supplychain-delivery_169016-71317.jpg?_wi=2",
           imageAlt: "professional freight truck highway",
         },
         {
@@ -198,11 +198,11 @@ export default function LandingPage() {
               imageAlt: "Logística",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg?_wi=1",
               imageAlt: "Logística",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/asian-depot-worker-scanning-barcodes-packages-warehouse-reviewing-shipping-labels_482257-136342.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/asian-depot-worker-scanning-barcodes-packages-warehouse-reviewing-shipping-labels_482257-136342.jpg?_wi=1",
           imageAlt: "professional freight truck highway",
         },
       ]}
@@ -256,14 +256,14 @@ export default function LandingPage() {
           name: "Sarah Johnson",
           handle: "CEO",
           testimonial: "Empresa super rápida e atendimento nota 1.000.",
-          imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468842.jpg?_wi=2",
         },
         {
           id: "2",
           name: "Michael Chen",
           handle: "CTO",
           testimonial: "Transporte impecável, nunca perdemos um prazo.",
-          imageSrc: "http://img.b2bpic.net/free-photo/asian-depot-worker-scanning-barcodes-packages-warehouse-reviewing-shipping-labels_482257-136342.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/asian-depot-worker-scanning-barcodes-packages-warehouse-reviewing-shipping-labels_482257-136342.jpg?_wi=2",
         },
         {
           id: "3",
